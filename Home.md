@@ -1,5 +1,5 @@
 Nana is a design by contract library for C/C++ orginally released as GNU Nana (but under the BSD license :-)).
-(code upload in progress).
+(code upload in progress, once its stable again I'll announce it which should be shortly).
 
 Nana provides improved support for assertion checking and logging in GNU C
 and C++. It provides:
